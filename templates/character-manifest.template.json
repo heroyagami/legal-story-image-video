@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "episode": "EP001",
+  "style_version": "v2-bv1k7no6secz",
+  "style_source": "docs/visual-style-bible.md",
+  "no_required_vector_assets": true,
+  "character_baseline": {
+    "proportion_seated_or_close": "1:1.5-1:2 大头Q版极简二维简笔画",
+    "proportion_standing": "1:2.5 大头Q版极简二维简笔画",
+    "face": "纯白大圆脸、黑豆豆眼、无鼻子、极简线条眉嘴",
+    "line_and_shading": "粗黑均匀描边、赛璐璐平涂明暗"
+  },
+  "anchors": {
+    "style_master": "anchors/style-master.png"
+  },
+  "roles": {
+    "protagonist": {
+      "display_name": "故事主角",
+      "gender_group": "female",
+      "hair": "简单深棕块面低盘发",
+      "outfit": "宽松米色针织衫、深灰长裤，赛璐璐平涂",
+      "visual_description": "纯白大圆脸、黑豆豆眼、无鼻子、粗黑均匀描边、简单深棕块面低盘发、宽松米色针织衫与深灰长裤",
+      "anchor_image": "anchors/char-protagonist.png"
+    },
+    "lawyer": {
+      "display_name": "曹义德律师（抽象化讲述者）",
+      "gender_group": "male",
+      "hair": "极简黑色短发（或光头轮廓）",
+      "outfit": "简约黑框眼镜、深色正装与暗红领带，赛璐璐平涂",
+      "visual_description": "纯白大圆脸、黑豆豆眼、无鼻子、粗黑均匀描边、极简黑色短发、简约黑框眼镜、深色正装与暗红领带",
+      "anchor_image": "anchors/char-lawyer.png"
+    }
+  }
+}

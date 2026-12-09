@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "episode": "EP001",
+  "style_version": "v2-bv1k7no6secz",
+  "style_source": "docs/visual-style-bible.md",
+  "target_unique_images": {
+    "min": 25,
+    "max": 35,
+    "note": "3-minute episode target; explicit reuse_of allowed for narrative callbacks"
+  },
+  "framing_mix_target": {
+    "medium": 0.6,
+    "medium_close": 0.3,
+    "wide_empty": 0.1
+  },
+  "anchors": {
+    "style_master": "anchors/style-master.png",
+    "characters": {
+      "protagonist": "anchors/char-protagonist.png",
+      "lawyer": "anchors/char-lawyer.png"
+    }
+  },
+  "shots": [
+    {
+      "id": "EP001-S001",
+      "start": 0.0,
+      "end": 5.5,
+      "duration": 5.5,
+      "beat": "开场建立",
+      "scene": "清晨暖黄阳光斜射进当代中国普通家庭客厅，原木餐桌与两只冒着热气的茶杯，窗帘轻垂",
+      "tone": "warm_yellow",
+      "framing": "medium",
+      "posture": "seated",
+      "roles": [
+        "protagonist"
+      ],
+      "camera": "slow_push",
+      "foreground_occlusion": "餐桌沿与前景茶杯自然遮挡人物下半身",
+      "output_image": "shots/EP001-S001.png",
+      "output_clip": null,
+      "reuse_of": null,
+      "status": "NOT_GENERATED"
+    },
+    {
+      "id": "EP001-S002",
+      "start": 5.5,
+      "end": 10.2,
+      "duration": 4.7,
+      "beat": "制度空间空镜",
+      "scene": "县城政务或婚姻登记大厅宽阔安静的走廊，冷灰自然天光穿过高窗，远处空置座椅与指示牌轮廓",
+      "tone": "cool_gray",
+      "framing": "wide_empty",
+      "posture": "none",
+      "roles": [],
+      "camera": "static",
+      "foreground_occlusion": "前景门框与墙角柱子形成纵深框景",
+      "output_image": "shots/EP001-S002.png",
+      "output_clip": null,
+      "reuse_of": null,
+      "status": "NOT_GENERATED"
+    }
+  ]
+}

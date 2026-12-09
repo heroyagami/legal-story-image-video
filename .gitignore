@@ -1,7 +1,42 @@
-node_modules/
+# OS / Editor / Python / Node
 .DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
 *.tmp
 *.log
+
+# Private audio & video media (never commit)
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Build, render & generated episode assets
 output/
 exports/
 working/
+tmp/
+episodes/*/shots/
+episodes/*/clips/
+episodes/*/renders/
+episodes/*/anchors/*.png
+episodes/*/anchors/*.jpg
+episodes/*/anchors/*.jpeg
+episodes/*/anchors/*.webp
+episodes/*/assets/
+episodes/*/*.review.html
+episodes/*/review.html
+episodes/*/visual-qa.json
+episodes/*/readiness.json
+*contact-sheet*.jpg
+*contact-sheet*.png
+*.render-report.json
